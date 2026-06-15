@@ -1,5 +1,5 @@
 # bibliotecas = pacotes de codigos prontos que a gente pode usar
-# Passo a passo do seu programa 
+# Passo a passo do seu programa com python e pyautogui
 
 import pyautogui  
 import time
